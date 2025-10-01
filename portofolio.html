@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya - Nama Anda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Faiq Aufa Nabil</h1>
+            <nav>
+                <ul>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#proyek">Proyek</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                    <li><a href="#">Home</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <img src="placeholder_foto.jpg" alt="Foto Profil" class="profile-img">
+                <h2>Halo, Saya Seorang <span id="typing-text"></span></h2>
+                <p>Selamat datang di portofolio saya. Saya bersemangat tentang desain web dan pengembangan perangkat lunak.</p>
+                <a href="#proyek" class="button">Lihat Proyek Saya</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang">
+        <div class="container">
+            <h2>Tentang Saya</h2>
+            <p>Saya [Keahlian Utama Anda, cth: Pengembang Web Front-End] dengan pengalaman selama X tahun. Saya ahli dalam HTML, CSS, JavaScript, dan framework seperti React/Vue. Saya senang memecahkan masalah dan membangun pengalaman digital yang indah dan fungsional.</p>
+            <h3>Keahlian</h3>
+            <ul>
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Desain Responsif</li>
+                <li>Git & GitHub</li>
+                <li>[Keahlian Lain, cth: Node.js, Python]</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="proyek" class="proyek">
+        <div class="container">
+            <h2>Proyek</h2>
+            <div class="proyek-grid">
+                <div class="proyek-item">
+                    <h3>Nama Proyek 1</h3>
+                    <p>Deskripsi singkat tentang proyek ini, teknologi yang digunakan, dan peran Anda.</p>
+                    <a href="#" target="_blank" class="project-link">Lihat Demo</a>
+                    <a href="#" target="_blank" class="project-link">Lihat Kode</a>
+                </div>
+                <div class="proyek-item">
+                    <h3>Nama Proyek 2</h3>
+                    <p>Deskripsi singkat tentang proyek ini, teknologi yang digunakan, dan peran Anda.</p>
+                    <a href="#" target="_blank" class="project-link">Lihat Demo</a>
+                    <a href="#" target="_blank" class="project-link">Lihat Kode</a>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="kontak">
+        <div class="container">
+            <h2>Hubungi Saya</h2>
+            <p>Tertarik untuk bekerja sama? Kirimkan saya email!</p>
+            <form id="contact-form">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" rows="5" required></textarea>
+
+                <button type="submit" class="button">Kirim Pesan</button>
+            </form>
+            <p id="form-status" style="margin-top: 10px;"></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Nama Anda. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

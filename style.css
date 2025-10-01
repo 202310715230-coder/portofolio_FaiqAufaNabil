@@ -1,0 +1,245 @@
+/* Pengaturan Ulang Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    scroll-behavior: smooth; /* Untuk navigasi yang mulus */
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* Header & Navigasi */
+header {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    float: left;
+    margin-top: 5px;
+}
+
+header nav {
+    float: right;
+}
+
+header ul {
+    list-style: none;
+}
+
+header ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+header ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header ul li a:hover {
+    color: #ff9900; /* Warna aksen */
+}
+
+/* Tombol */
+.button {
+    display: inline-block;
+    background: #ff9900;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background: #e68a00;
+}
+
+/* Bagian Hero */
+.hero {
+    background: #fff;
+    text-align: center;
+    padding: 100px 0;
+    min-height: 80vh; /* Agar memenuhi sebagian besar layar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h2 {
+    margin: 10px 0;
+    font-size: 2.5em;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ff9900;
+    margin-bottom: 20px;
+}
+
+#typing-text {
+    color: #ff9900;
+    font-weight: bold;
+}
+
+/* Bagian Lain */
+section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+#tentang {
+    background: #fff;
+}
+
+#tentang h3 {
+    margin-top: 30px;
+    color: #ff9900;
+}
+
+#tentang ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#tentang ul li {
+    background: #eee;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.proyek {
+    background: #f9f9f9;
+}
+
+.proyek-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.proyek-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.project-link {
+    display: inline-block;
+    margin-right: 10px;
+    color: #333;
+    text-decoration: none;
+    border: 1px solid #333;
+    padding: 5px 10px;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+
+.project-link:hover {
+    background: #333;
+    color: #fff;
+}
+
+/* Kontak */
+#kontak {
+    background: #fff;
+}
+
+#contact-form {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+#contact-form label,
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#contact-form textarea {
+    resize: vertical;
+}
+
+#contact-form button {
+    width: 100%;
+    border: none;
+}
+
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9em;
+}
+
+/* Media Queries untuk responsif */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+
+    header h1,
+    header nav {
+        float: none;
+        text-align: center;
+    }
+
+    header nav ul {
+        padding-top: 10px;
+    }
+
+    header ul li {
+        margin: 0 10px;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+}
